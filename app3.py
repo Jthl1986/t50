@@ -636,7 +636,7 @@ def app4():
                 }
       
 #LECTURA VARIABLES
-    df = pd.read_csv('https://raw.githubusercontent.com/Jthl1986/T1/main/variablesjun26.csv') #variablessep25vf1.csv
+    df = pd.read_csv('https://raw.githubusercontent.com/Jthl1986/T1/main/variablessep26.csv') #variablessep25vf1.csv
 
     # Crear un diccionario para almacenar las variables y valores
     variables_dict = {}
@@ -2749,6 +2749,6 @@ with st.sidebar:
     Desarrollado por JSantacecilia  y JSaborido
     para Equipo Agro 
     """, unsafe_allow_html=True)
-    st.caption("Datos del Informe Marzo 2026 SAGYP")
+    st.caption("Datos del Informe Septiembre 2026 SAGYP")
     abrir_google_maps()
     #st_lottie(lottie_book, speed=0.5, height=50, key="initial")
